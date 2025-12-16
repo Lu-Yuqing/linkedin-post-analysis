@@ -1,0 +1,114 @@
+{
+  "functions": {
+    "full_match": [
+      "climate",
+      "sustainability",
+      "environmental",
+      "resilience",
+      "adaptation",
+      "impact",
+      "renewable",
+      "green",
+      "ai",
+      "artificial intelligence",
+      "machine learning",
+      "data scientist"
+    ],
+    "partial_match": [
+      "data",
+      "technology",
+      "engineering",
+      "analytics",
+      "innovation",
+      "development",
+      "research",
+      "science"
+    ]
+  },
+
+  "seniority": {
+    "exact": [
+      "ceo",
+      "cfo",
+      "cto",
+      "coo",
+      "cso",
+      "chief",
+      "founder",
+      "co-founder",
+      "vp",
+      "vice president",
+      "evp",
+      "svp",
+      "director",
+      "head"
+    ],
+    "near_match": [
+      "manager",
+      "lead",
+      "senior",
+      "principal"
+    ]
+  },
+
+  "company_types": {
+    "exact": [
+      "nonprofit",
+      "ngo",
+      "foundation",
+      "university",
+      "research institute",
+      "lab",
+      "ai startup",
+      "climate tech",
+      "social enterprise"
+    ],
+    "adjacent": [
+      "consulting",
+      "policy",
+      "advisory",
+      "public sector",
+      "tech company",
+      "saas",
+      "analytics firm",
+      "environmental consulting"
+    ]
+  },
+
+  "geos": {
+    "priority": [
+      "kenya",
+      "nigeria",
+      "south africa",
+      "ghana",
+      "india",
+      "bangladesh",
+      "indonesia",
+      "philippines",
+      "brazil",
+      "mexico",
+      "peru",
+      "tanzania",
+      "uganda"
+    ]
+  },
+
+  "exclusions": [
+    "student",
+    "intern",
+    "seeking opportunities",
+    "looking for",
+    "unemployed",
+    "job seeker",
+    "freelancer",
+    "open to work"
+  ],
+
+  "bonus_keywords": [
+    "climate",
+    "ai",
+    "resilience",
+    "sustainability",
+    "adaptation"
+  ]
+}

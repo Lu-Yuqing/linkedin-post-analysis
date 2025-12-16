@@ -1,0 +1,16 @@
+name,title,company,role_function,seniority,company_type,geo,score,score_reason,excluded
+Priya Patel,Director of Environmental Policy,Nonprofit Organization,Full: environmental,Exact,Exact: nonprofit,India,100,Function+Seniority+Type+Geo+Bonus,False
+Maria Garcia,Founder & CEO,Climate Resilience NGO,"Full: climate, resilience",Exact,Exact: ngo,Mexico,100,Function+Seniority+Type+Geo+Bonus,False
+Sarah Chen,Chief Sustainability Officer,Climate Tech Startup,"Full: climate, sustainability",Exact,Exact: climate tech,United States,95,Function+Seniority+Type+Bonus,False
+Marcus Johnson,VP of Engineering,AI Startup,Full: ai,Exact,Exact: ai startup,Kenya,95,Function+Seniority+Type+Geo,False
+Lisa Rodriguez,Head of Product,Green Technology Company,Full: green,Exact,None,Brazil,80,Function+Seniority+Geo+Bonus,False
+Michael Davis,VP of Operations,Climate Adaptation Agency,"Full: climate, adaptation",Exact,None,Ghana,80,Function+Seniority+Geo+Bonus,False
+Robert Brown,CTO,Renewable Energy Startup,Full: renewable,Exact,None,South Africa,75,Function+Seniority+Geo,False
+Jennifer Lee,Research Scientist,Environmental Research Institute,Full: environmental,None,Exact: research institute,Indonesia,75,Function+Type+Geo+Bonus,False
+Ahmed Hassan,Climate Risk Manager,Financial Services,Full: climate,Near,None,Nigeria,65,Function+Seniority+Geo+Bonus,False
+Anna Kowalski,Lead Data Analyst,Sustainability Consulting,Full: sustainability,Near,Adjacent: consulting,Poland,65,Function+Seniority+Type+Bonus,False
+David Kim,Data Scientist,Environmental Consulting Firm,"Full: environmental, data scientist",None,"Adjacent: consulting, environmental consulting",South Korea,55,Function+Type+Bonus,False
+Yuki Tanaka,Environmental Engineer,Green Building Firm,"Full: environmental, green",None,None,Japan,50,Function+Bonus,False
+James Wilson,Senior Software Engineer,Tech Company,None,Near,Adjacent: tech company,United States,20,Seniority+Type,False
+Emma Thompson,Student Intern,University Research Lab,Partial: research,None,"Exact: university, lab",United States,-100,Excluded,True
+John Smith,Looking for opportunities,Freelancer,None,None,None,Remote,-100,Excluded,True
